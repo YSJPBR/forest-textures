@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+      {"model": "block/bricks", "weight":75 },
+      {"model": "block/bricks1", "weight":25 }
+        ]
+    }
+}
